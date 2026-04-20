@@ -1,0 +1,4 @@
+IAM >>
+S3 Full Access
+DynamoDB Full Access
+Cloudwatch full Access
